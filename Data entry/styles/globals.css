@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #11141a;
+}
+
+::selection { background: rgba(224, 179, 65, 0.3); }
+
+/* The simulator lays out fields in a 2-column grid via inline styles. On narrow
+   screens we can't easily override inline grid, so the simulator's own layout
+   is already responsive via flex wrapping; this rule just ensures the page
+   doesn't force horizontal scroll on small phones. */
+@media (max-width: 560px) {
+  body { font-size: 15px; }
+}
